@@ -1,3 +1,5 @@
+Video Link: https://share.vidyard.com/watch/8JpsAUPSy1Ezcid3Gr9FNv
+
 <h1>Typing Speed Test: Interactive Typing Practice Simulator</h1> 
 
 I built an interactive typing practice tool using Python and Streamlit that feels just like a real typing test. 
