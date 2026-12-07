@@ -29,7 +29,7 @@ In addition it displays your result on a graph.
 
 <h2>How To Use</h2>
 <ol>
-  <li>Choose a difficulty from the </li>
+  <li>Choose a difficulty from the dropdown menu</li>
   <li>Click the typing box and start typing the text shown above it. The timer starts on your first key.</li>
   <li>Watch the letters changes colours as you type (Red = Wrong, Green = Correct)</li>
   <li>When you reach the end of the text. It displays your results</li>
